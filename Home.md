@@ -1,4 +1,5 @@
-# 🐝 BeeFleet - Documentação
+
+![image](https://github.com/user-attachments/assets/2749e893-950a-4138-afe3-f7a4a5e77537)
 
 Bem-vindo à documentação oficial do BeeFleet! 
 
